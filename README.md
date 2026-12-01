@@ -49,12 +49,13 @@ Proyecto desarrollado con **HTML, CSS y JavaScript vanilla** (módulos ES6), sin
     ├── logo.svg
     └── albahaca.webp
     └── champiñones.webp
-    └── cuatro quesos.webp
+    └── cuatro_quesos.webp
     └── diavola.webp
-    └── jamón crudo.webp
+    └── jamón_crudo.webp
     └── morrón.webp
     └── mozzarella.webp
     └── napolitana.webp
+    └── pizza_italiana.webp
     └── pizza_muzza.webp
     └── pizza_san_martin.webp
 
