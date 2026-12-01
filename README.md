@@ -9,12 +9,12 @@ Proyecto desarrollado con **HTML, CSS y JavaScript vanilla** (módulos ES6), sin
 
 ## ✨ Características
 
-- **Galería de productos dinámica:** las pizzas se cargan desde un archivo `productos.json` con `fetch` y se dibujan en el DOM.
-- **Buscador en tiempo real:** filtra las pizzas por nombre mientras se escribe.
-- **Modal de detalle:** al hacer clic en la imagen de una pizza se abre un modal (SweetAlert2) con foto, descripción y precio.
+- **Galería de productos dinámica:** Las pizzas se cargan desde un archivo `productos.json` con `fetch` y se dibujan en el DOM.
+- **Buscador en tiempo real:** Filtra las pizzas por nombre mientras se escribe.
+- **Modal de detalle:** Al hacer clic en la imagen de una pizza se abre un modal (SweetAlert2) con foto, descripción y precio.
 - **Diseño responsive:** 3 columnas en escritorio, 2a en tablet (< 1024px) y 1 en mobile (< 768px).
-- **Animaciones:** de entrada en los titulos con Animate.css.
-- **Botón flotante de Whatsapp:** 
+- **Animaciones:** De entrada en los títulos con Animate.css.
+- **Botón flotante de Whatsapp** 
 
 ## 🛠 Tecnologías
 
@@ -37,7 +37,7 @@ Proyecto desarrollado con **HTML, CSS y JavaScript vanilla** (módulos ES6), sin
 .
 ├── index.html            
 ├── main.js               
-├── products.json        
+├── productos.json        
 ├── css/
 │   └── style.css          
 ├── js/
@@ -46,8 +46,17 @@ Proyecto desarrollado con **HTML, CSS y JavaScript vanilla** (módulos ES6), sin
 │   └── core/
 │       └── products.js    
 └── img/
-    ├── logo.webp
-    └── pizza-*.jpg 
+    ├── logo.svg
+    └── albahaca.webp
+    └── champiñones.webp
+    └── cuatro quesos.webp
+    └── diavola.webp
+    └── jamón crudo.webp
+    └── morrón.webp
+    └── mozzarella.webp
+    └── napolitana.webp
+    └── pizza_muzza.webp
+    └── pizza_san_martin.webp
 
 ```
 
